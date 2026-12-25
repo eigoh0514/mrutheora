@@ -3,7 +3,7 @@
 Ogg Theora（`.ogv`）のムービーを Windows のウィンドウ（HWND）に再生する DLL です。C の関数（`extern "C"`）で呼び出せるので、C / C++ のほか、DLL を読み込める言語から使えます。
 ALC Software Laboratory（ALCSoftLab）が無料で配布しています。
 
-- 今の版: **1.4.0.0**（2026-12-20）
+- 今の版: **1.5.0.0**（2026-12-26）
 - ダウンロード: このリポジトリの [Releases](../../releases)
 - 変更の履歴: [CHANGELOG.md](CHANGELOG.md)
 - サイト: https://alcsoftlab.com/tools/mrutheora
@@ -87,7 +87,7 @@ Copyright (C) ALC Software Laboratory. All Rights Reserved.
 
 | どこから | ファイル |
 |---|---|
-| このリポジトリの [Releases](../../releases)（v1.4.0.0） | `mrutheora_1_4_0_0_GitHub.zip`（639,657 バイト。SHA-256 `e4cc3f3ea12fbeb90a5616cca80898ae2cb8d085ea4607dffbf558747d652a98`） |
+| このリポジトリの [Releases](../../releases)（v1.5.0.0） | `mrutheora_1_5_0_0_GitHub.zip`（639,762 バイト。SHA-256 `d68149a95447cca10debc3e1d52e44bd1985c8ae8edab85e1ab28a7f7476a667`） |
 | サイト（見本のムービーあり） | https://alcsoftlab.com/tools/mrutheora |
 
 同じ所にある `.sha256.txt` で、ファイルが壊れていないかを確かめられます（PowerShell の `Get-FileHash <zip> -Algorithm SHA256`）。
